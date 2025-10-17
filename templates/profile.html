@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Profile</title>
+    <style>
+        body { font-family: Arial; background: #e0f7fa; padding: 20px; }
+        .card { background: white; padding: 20px; border-radius: 8px; max-width: 400px; margin: auto; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h2 { color: #007BFF; }
+        ul { padding-left: 20px; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>👤 {‌{ name }}</h2>
+        <p>🎂 Age: {‌{ age }}</p>
+        <p>🏙️ City: {‌{ city }}</p>
+        <p>🎯 Hobbies:</p>
+        <ul>
+            {% for hobby in hobbies %}
+                <li>{{ hobby.strip() }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+</body>
+</html>
+
